@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Shipping</title>
+    <!-- external css -->
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- fontawesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Edu+AU+VIC+WA+NT+Guides:wght@400..700&family=Faculty+Glyphic&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div>
+        <div>
+            <div class="promo-bar">
+                ← Free Domestic Shipping on Orders $49+ <a href="#">Shop Now</a> →
+            </div>
+
+            <!-- Navbar -->
+            <nav class="navbar">
+                <div class="nav-left">
+                    <img src="./image/Logo-Blesscoffeebean.jpg" alt="Logo" class="logo" />
+                    <ul class="nav-links">
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./shipping.html">Free Shipping</a></li>
+                        <li><a href="./coffee.html">Coffee</a></li>
+                        <li><a href="./about.html">About Us</a></li>
+                        <li><a href="./contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="nav-right">
+                    <div class="login">
+                        <span class="icon"><i class="fa-regular fa-user"></i></span>
+                        <a href="#">LOG IN</a>
+                    </div>
+                    <div class="search">
+                        <input type="text" id="searchInput" placeholder="Organic Coffee" />
+                        <button onclick="search()">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </div>
+                    <div class="cart"><i class="fa-solid fa-cart-shopping"></i></div>
+                </div>
+            </nav>
+        </div>
+
+        <section class="hero-sec">
+            <div class="text-box">
+                <h1>BLESS COFFEE SUBSCRIPTIONS + FREE SHIPPING<br>FRESH FROM OUR ROASTERY</h1>
+                <p>Why go to the store? Enjoy our freshest coffee delivered directly to your door, exactly when you want
+                    it. Plus, free shipping always.</p>
+            </div>
+        </section>
+
+        <section class="how-it-works">
+            <h2>HOW IT WORKS</h2>
+            <div class="steps-container">
+                <!-- Step 1 -->
+                <div class="step">
+                    <div class="step-image">
+                        <img src="./image/Shipping 2.jpg" alt="Choose" />
+                        <div class="step-number">1</div>
+                    </div>
+                    <h3>CHOOSE</h3>
+                    <p>
+                        Let us help you discover something new with our Curated Subscriptions,
+                        or build your own with our customer-favorite coffees.
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="step">
+                    <div class="step-image">
+                        <img src="./image/bless_coffee_box.jpg" alt="Customize" />
+                        <div class="step-number">2</div>
+                    </div>
+                    <h3>CUSTOMIZE</h3>
+                    <p>
+                        Let us know how much, how often, and which grind is right for you.
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="step">
+                    <div class="step-image">
+                        <img src="./image/shipping1.webp" alt="Enjoy" />
+                        <div class="step-number">3</div>
+                    </div>
+                    <h3>ENJOY</h3>
+                    <p>
+                        Experience the freshest coffee, hand roasted and delivered directly to
+                        you. Reschedule or cancel your box at any time.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="subscribe-section">
+            <div class="subscribe-left">
+                <h2>WHY SUBSCRIBE?</h2>
+
+                <div class="subscribe-feature">
+                    <div>
+                        <h4>FREE SHIPPING</h4>
+                        <p>Our coffee subscriptions include free shipping, so you can enjoy every cup</p>
+                    </div>
+                </div>
+
+                <div class="subscribe-feature">
+                    <div>
+                        <h4>SAVE MORE WHEN YOU SPEND MORE</h4>
+                        <p>Save 5% on orders over $29 or 10% on orders over $49</p>
+                    </div>
+                </div>
+
+                <div class="subscribe-feature">
+                    <div>
+                        <h4>EXCLUSIVE ACCESS</h4>
+                        <p>Get access to subscriber-exclusive coffees and limited time roasts</p>
+                    </div>
+                </div>
+
+                <div class="subscribe-feature">
+                    <div>
+                        <h4>NEW COFFEE EACH MONTH</h4>
+                        <p>Our Curated Series coffee subscriptions feature a different coffee each month</p>
+                    </div>
+                </div>
+
+                <div class="subscribe-feature">
+                    <div>
+                        <h4>DELIVERED TO YOUR DOOR</h4>
+                        <p>Reschedule or cancel your subscription at any time</p>
+                    </div>
+                </div>
+
+                <button class="subscribe-btn">CHOOSE YOUR SUBSCRIPTION</button>
+            </div>
+
+            <div class="subscribe-right">
+                <img src="./image/bless_coffee_package.jpg" alt="Bless Coffee Package">
+            </div>
+        </section>
+
+        <section class="promo-banner">
+            <h2>START YOUR NEW SUBSCRIPTION WITH 28% OFF YOUR FIRST SHIPMENT</h2>
+            <p>Use promo code <strong>NEWSUB28</strong> at checkout</p>
+            <button class="promo-btn">CHOOSE YOUR SUBSCRIPTION</button>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-section logo-info">
+                <div class="logo-circle">
+                    <img src="./image/Logo-Blesscoffeebean.jpg" alt="Bless Coffee Beans Logo">
+                </div>
+                <p class="brand">Bless Coffee Beans</p>
+                <p class="location">Kitchener, Canada</p>
+
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>HELP CENTER</h4>
+                <ul>
+                    <li>Contact Us</li>
+                    <li>Help Center</li>
+                    <li>Shipping & Returns</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>COMPANY</h4>
+                <ul>
+                    <li>Careers</li>
+                    <li>Our People</li>
+                    <li>Newsroom</li>
+                    <li>Code of Ethics</li>
+                    <li>Supply Chain Transparency</li>
+                    <li>Supplier Code of Conduct</li>
+                    <li><strong>Gift Cards</strong></li>
+                    <li>Shop Gift Cards</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>OFFERS</h4>
+                <ul>
+                    <li>Student Discount</li>
+                    <li>Current Offers</li>
+                    <li>Get $25</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>PARTNER WITH BLESS</h4>
+                <ul>
+                    <li>Foodservice Program</li>
+                    <li>Become an Affiliate</li>
+                    <li>Franchise</li>
+                </ul>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+
+
+
+    </div>
+
+</body>
+
+</html>
